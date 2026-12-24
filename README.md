@@ -1,2 +1,5 @@
-# codeaibc-hibaaa-rang-boutique
-rang-boutique by Hiba Rashid
+# rang-boutique
+
+Built by **Hiba Rashid** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/hibaaa/rang-boutique/
